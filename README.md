@@ -91,11 +91,12 @@ Using groups instead of assigning permissions directly to users simplifies admin
 
 **Figure 1.** Operating identity verification.
 
-![Figure 1](EVIDENCE/lab%201%20ss/01-sts-identity.png)
+<img width="574" height="136" alt="01-sts-identity" src="https://github.com/user-attachments/assets/3c2cc5d5-b6e3-4a63-8553-54a7a0068fdb" />
+
 
 **Figure 2.** CloudAdmin user successfully added to the Admins group.
 
-![Figure 2](EVIDENCE/lab%201%20ss/02-admin-group.png)
+<img width="605" height="343" alt="02-admin-group" src="https://github.com/user-attachments/assets/a0c219e8-b26b-477f-9511-777ee91cb677" /> 
 
 ---
 
@@ -121,8 +122,7 @@ The Analyst account demonstrates the principle of least privilege by granting on
 
 **Figure 3.** Analyst user attached only to the AmazonS3ReadOnlyAccess policy.
 
-![Figure 3](EVIDENCE/lab%201%20ss/03-analyst-policy.png)
-
+<img width="647" height="173" alt="03-analyst-policy" src="https://github.com/user-attachments/assets/b844522c-efb9-4099-99cc-cae66b0280df" />
 
 ---
 
@@ -148,11 +148,11 @@ Long-lived credentials increase security risks. Deactivating unused access keys 
 
 **Figure 4.** Analyst access key created successfully.
 
-![Figure 4](EVIDENCE/lab%201%20ss/04-access-key.png)
+<img width="533" height="211" alt="04-access-key" src="https://github.com/user-attachments/assets/9f49f03e-d58b-4a63-9b98-e3af1e3d5daf" />
 
 **Figure 5.** Access key deactivated after rotation.
 
-![Figure 5](EVIDENCE/lab%201%20ss/05-access-key-inactive.png)
+<img width="531" height="214" alt="05-access-key-inactive" src="https://github.com/user-attachments/assets/d68f945b-dc46-44d5-a97b-6110694ee0ae" />
 
 ---
 
@@ -178,8 +178,7 @@ Namespaces isolate workloads and resources, improving organization and enhancing
 
 **Figure 6.** Kubernetes namespaces successfully created.
 
-![Figure 6](EVIDENCE/lab%201%20ss/06-namespaces.png)
-
+<img width="320" height="165" alt="06-namespaces" src="https://github.com/user-attachments/assets/de474bfc-e980-4dbc-9272-9fd91dd2cdec" />
 
 ---
 
@@ -205,7 +204,7 @@ The role grants permission only to view pods. The RoleBinding assigns this role 
 
 **Figure 7.** RoleBinding successfully created.
 
-![Figure 7](EVIDENCE/lab%201%20ss/07-rolebinding.png)
+<img width="401" height="86" alt="07-rolebinding" src="https://github.com/user-attachments/assets/329544bf-08b4-4df6-b345-267cf32e040c" />
 
 ---
 
@@ -231,11 +230,11 @@ The service account was authorized to list pods in the **dev** namespace but den
 
 **Figure 8.** RBAC authorization results (YES / NO / NO).
 
-![Figure 8](EVIDENCE/lab%201%20ss/08-rbac-test.png)
+<img width="466" height="162" alt="08-rbac-test" src="https://github.com/user-attachments/assets/a1bd96c4-ebdb-434a-99a6-f988b6f7fc62" />
 
 **Figure 9.** RoleBinding YAML verification.
 
-![Figure 9](EVIDENCE/lab%201%20ss/09-rolebinding-yaml.png)
+<img width="587" height="304" alt="09-rolebinding-yaml" src="https://github.com/user-attachments/assets/11a5842c-e099-491b-a8fb-9cec7b3cd612" />
 
 ---
 
