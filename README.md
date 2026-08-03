@@ -37,15 +37,15 @@ After completing this lab, the following learning outcomes were achieved:
 
 | Component               | Status     | Evidence                            |
 | ----------------------- | ---------- | ----------------------------------- |
-| LocalStack IAM          | Running    | EVIDENCE/01-sts-identity.png        |
-| IAM Admin Group         | Configured | EVIDENCE/02-admin-group.png         |
-| Read-Only Analyst User  | Configured | EVIDENCE/03-analyst-policy.png      |
-| Access Key              | Created    | EVIDENCE/04-access-key.png          |
-| Access Key Rotation     | Completed  | EVIDENCE/05-access-key-inactive.png |
-| Kubernetes Namespaces   | Created    | EVIDENCE/06-namespaces.png          |
-| RBAC RoleBinding        | Configured | EVIDENCE/07-rolebinding.png         |
-| RBAC Authorization Test | Successful | EVIDENCE/08-rbac-test.png           |
-| RBAC Verification YAML  | Verified   | EVIDENCE/09-rolebinding-yaml.png    |
+| LocalStack IAM          | Running    | EVIDENCE/01-sts-identity.jpeg        |
+| IAM Admin Group         | Configured | EVIDENCE/02-admin-group.jpeg         |
+| Read-Only Analyst User  | Configured | EVIDENCE/03-analyst-policy.jpeg      |
+| Access Key              | Created    | EVIDENCE/04-access-key.jpeg          |
+| Access Key Rotation     | Completed  | EVIDENCE/05-access-key-inactive.jpeg |
+| Kubernetes Namespaces   | Created    | EVIDENCE/06-namespaces.jpeg          |
+| RBAC RoleBinding        | Configured | EVIDENCE/07-rolebinding.jpeg         |
+| RBAC Authorization Test | Successful | EVIDENCE/08-rbac-test.jpeg           |
+| RBAC Verification YAML  | Verified   | EVIDENCE/09-rolebinding-yaml.jpeg    |
 
 ---
 
